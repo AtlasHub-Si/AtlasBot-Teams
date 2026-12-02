@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.vercel/
+tsconfig.tsbuildinfo
+.DS_Store
+*.log
+
+# Keep large MP4 reels out of Git history (host via GitHub Releases / R2 / Vercel Blob)
+public/media/**/*.mp4
+

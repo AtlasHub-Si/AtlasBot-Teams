@@ -1,0 +1,280 @@
+{
+  "format": "atlasbot.catalog",
+  "version": 1,
+  "owner": "AtlasHub.SI",
+  "ecosystem": [
+    "AtlasDesk-Suite",
+    "AtlasBot",
+    "AtlasHQ"
+  ],
+  "teams": [
+    {
+      "slug": "100x-marketing",
+      "name": "100x Marketing Team",
+      "summary": "Transforme metas do AtlasDesk-Suite em campanhas focadas, auditáveis e mensuráveis em um ciclo contínuo.",
+      "category": "Growth & Campanhas",
+      "ecosystem": [
+        "AtlasDesk-Suite",
+        "AtlasBot",
+        "AtlasHQ"
+      ],
+      "triggerCode": "MARKETING100X",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Lançamento de Nova Funcionalidade ou Produto B2B: Campanha coerente lançada em dias, com preflight 100% validado e regra objetiva de escala.",
+      "setupMinutes": 6,
+      "package": "packages/100x-marketing.md",
+      "manifest": "teams/100x-marketing/team.atlasteam.json",
+      "readme": "teams/100x-marketing/README.md",
+      "folder": "teams/100x-marketing",
+      "main": "teams/100x-marketing/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 4,
+      "skills": [
+        "teams/100x-marketing/skills/campaign-sprint/SKILL.md",
+        "teams/100x-marketing/skills/experiment-review/SKILL.md",
+        "teams/100x-marketing/skills/positioning-brief/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "AtlasDesk-Suite (CRM & Sala)",
+          "AtlasHQ (Governança Multi-Agente)",
+          "Google Analytics (GA4)",
+          "Google Sheets",
+          "Slack"
+        ]
+      },
+      "media": {
+        "infographic": "/media/100x-marketing/infographic-4x5.png",
+        "reel": "/media/100x-marketing/reel-pt-br.mp4",
+        "blueprintPdf": "/media/100x-marketing/blueprint-pt-br.pdf"
+      },
+      "avatars": [
+        {
+          "key": "lisboa",
+          "name": "Lisboa",
+          "title": "Growth Lead",
+          "color": "blue",
+          "avatarPreset": "guide",
+          "picture": "/avatars/guide.png"
+        },
+        {
+          "key": "paris",
+          "name": "Paris",
+          "title": "Creative & Copy Lead",
+          "color": "purple",
+          "avatarPreset": "creator",
+          "picture": "/avatars/creator.png"
+        },
+        {
+          "key": "toquio",
+          "name": "Tóquio",
+          "title": "Distribution Lead",
+          "color": "pink",
+          "avatarPreset": "flow",
+          "picture": "/avatars/flow.png"
+        },
+        {
+          "key": "zurique",
+          "name": "Zurique",
+          "title": "Growth Analyst",
+          "color": "green",
+          "avatarPreset": "analyst",
+          "picture": "/avatars/analyst.png"
+        }
+      ]
+    },
+    {
+      "slug": "competitor-watch",
+      "name": "Competitor Watch",
+      "summary": "Monitoramento ético de sinais públicos e briefs de decisão calmos no AtlasHQ — sem pânico nem ruído cosmético.",
+      "category": "Inteligência de Mercado",
+      "ecosystem": [
+        "AtlasHQ",
+        "AtlasDesk-Suite",
+        "AtlasBot"
+      ],
+      "triggerCode": "COMPWATCH",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Radar Semanal de Preços e Empacotamento Concorrente: Vendedores preparados na mesma semana sem reuniões de pânico.",
+      "setupMinutes": 5,
+      "package": "packages/competitor-watch.md",
+      "manifest": "teams/competitor-watch/team.atlasteam.json",
+      "readme": "teams/competitor-watch/README.md",
+      "folder": "teams/competitor-watch",
+      "main": "teams/competitor-watch/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 2,
+      "skills": [
+        "teams/competitor-watch/skills/change-detection/SKILL.md",
+        "teams/competitor-watch/skills/decision-brief/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "AtlasHQ (Coordenação Executiva)",
+          "AtlasDesk-Suite (CRM & Battlecards)",
+          "Google Sheets",
+          "Slack / Alertas Executivos"
+        ]
+      },
+      "media": {
+        "infographic": "/media/competitor-watch/infographic-4x5.png",
+        "reel": "/media/competitor-watch/reel-pt-br.mp4",
+        "blueprintPdf": "/media/competitor-watch/blueprint-pt-br.pdf"
+      },
+      "avatars": [
+        {
+          "key": "viena",
+          "name": "Viena",
+          "title": "Competitive Researcher",
+          "color": "cyan",
+          "avatarPreset": "shield",
+          "picture": "/avatars/shield.png"
+        },
+        {
+          "key": "singapura",
+          "name": "Singapura",
+          "title": "Strategy Analyst",
+          "color": "green",
+          "avatarPreset": "analyst",
+          "picture": "/avatars/analyst.png"
+        }
+      ]
+    },
+    {
+      "slug": "inbox-follow-up",
+      "name": "Inbox & CRM Follow-up",
+      "summary": "Triagem inteligente de conversas + rascunhos ancorados no AtlasDesk-Suite CRM com zero envio automático.",
+      "category": "Vendas & CRM",
+      "ecosystem": [
+        "AtlasDesk-Suite CRM",
+        "AtlasBot"
+      ],
+      "triggerCode": "FOLLOWUPCRM",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Recuperação Diária de Propostas Sem Resposta no AtlasDesk-Suite CRM: Aumento direto na taxa de fechamento sem esforço manual de revisão de caixas.",
+      "setupMinutes": 4,
+      "package": "packages/inbox-follow-up.md",
+      "manifest": "teams/inbox-follow-up/team.atlasteam.json",
+      "readme": "teams/inbox-follow-up/README.md",
+      "folder": "teams/inbox-follow-up",
+      "main": "teams/inbox-follow-up/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 2,
+      "skills": [
+        "teams/inbox-follow-up/skills/follow-up-triage/SKILL.md",
+        "teams/inbox-follow-up/skills/specific-follow-up/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "AtlasDesk-Suite CRM",
+          "Gmail / E-mail Corporativo",
+          "Slack / Notificações AtlasDesk"
+        ]
+      },
+      "media": {
+        "infographic": "/media/inbox-follow-up/infographic-4x5.png",
+        "reel": "/media/inbox-follow-up/reel-pt-br.mp4",
+        "blueprintPdf": "/media/inbox-follow-up/blueprint-pt-br.pdf"
+      },
+      "avatars": [
+        {
+          "key": "madri",
+          "name": "Madri",
+          "title": "Sales Operations Analyst",
+          "color": "cyan",
+          "avatarPreset": "shield",
+          "picture": "/avatars/shield.png"
+        },
+        {
+          "key": "milao",
+          "name": "Milão",
+          "title": "Follow-up Writer",
+          "color": "pink",
+          "avatarPreset": "flow",
+          "picture": "/avatars/flow.png"
+        }
+      ]
+    },
+    {
+      "slug": "seo-growth",
+      "name": "SEO Growth Team",
+      "summary": "Tráfego orgânico auditável da pesquisa de intenção à auditoria técnica e briefings editoriais sem keyword stuffing.",
+      "category": "Aquisição Orgânica",
+      "ecosystem": [
+        "AtlasDesk-Suite",
+        "AtlasBot"
+      ],
+      "triggerCode": "SEOGROWTH",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Plano SEO de 30 Dias Baseado em Search Console Real: Foco nas 3 oportunidades de maior retorno em vez de tarefas cosméticas.",
+      "setupMinutes": 5,
+      "package": "packages/seo-growth.md",
+      "manifest": "teams/seo-growth/team.atlasteam.json",
+      "readme": "teams/seo-growth/README.md",
+      "folder": "teams/seo-growth",
+      "main": "teams/seo-growth/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 4,
+      "skills": [
+        "teams/seo-growth/skills/content-brief/SKILL.md",
+        "teams/seo-growth/skills/keyword-opportunity-map/SKILL.md",
+        "teams/seo-growth/skills/technical-seo-triage/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "AtlasDesk-Suite (CRM & Conteúdo)",
+          "Google Search Console",
+          "Google Analytics (GA4)",
+          "Google Sheets"
+        ]
+      },
+      "media": {
+        "infographic": "/media/seo-growth/infographic-4x5.png",
+        "reel": "/media/seo-growth/reel-pt-br.mp4",
+        "blueprintPdf": "/media/seo-growth/blueprint-pt-br.pdf"
+      },
+      "avatars": [
+        {
+          "key": "londres",
+          "name": "Londres",
+          "title": "SEO Strategist",
+          "color": "blue",
+          "avatarPreset": "guide",
+          "picture": "/avatars/guide.png"
+        },
+        {
+          "key": "seul",
+          "name": "Seul",
+          "title": "Keyword Researcher",
+          "color": "green",
+          "avatarPreset": "analyst",
+          "picture": "/avatars/analyst.png"
+        },
+        {
+          "key": "berlim",
+          "name": "Berlim",
+          "title": "Technical SEO Auditor",
+          "color": "orange",
+          "avatarPreset": "builder",
+          "picture": "/avatars/builder.png"
+        },
+        {
+          "key": "roma",
+          "name": "Roma",
+          "title": "SEO Content Editor",
+          "color": "purple",
+          "avatarPreset": "creator",
+          "picture": "/avatars/creator.png"
+        }
+      ]
+    }
+  ]
+}
