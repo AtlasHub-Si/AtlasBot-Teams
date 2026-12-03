@@ -18,6 +18,23 @@ function safeFile(relPath, suffix) {
 }
 
 const catalogPath = join(root, "catalog.json");
+const citiesRegistryPath = join(root, "registry", "cities.json");
+const registeredCityKeys = new Set();
+
+if (!existsSync(citiesRegistryPath)) {
+  fail("registry/cities.json missing — canonical World-Cities registry is required");
+} else {
+  const reg = JSON.parse(readFileSync(citiesRegistryPath, "utf8"));
+  if (reg.format !== "atlasbot.cities" || !Array.isArray(reg.cities)) {
+    fail("registry/cities.json must be format atlasbot.cities");
+  } else {
+    for (const city of reg.cities) {
+      if (registeredCityKeys.has(city.key)) fail(`registry/cities.json: duplicate city key "${city.key}"`);
+      registeredCityKeys.add(city.key);
+    }
+  }
+}
+
 if (!existsSync(catalogPath)) {
   fail("catalog.json missing — run npm run catalog first");
 } else {
@@ -39,6 +56,9 @@ if (!existsSync(catalogPath)) {
       for (const av of team.avatars ?? []) {
         const avPath = join(root, "public", av.picture.replace(/^\//, ""));
         if (!existsSync(avPath)) fail(`${team.slug}: missing avatar asset public${av.picture}`);
+        if (registeredCityKeys.size > 0 && !registeredCityKeys.has(av.key)) {
+          fail(`${team.slug}: agent "${av.key}" is not registered in registry/cities.json`);
+        }
       }
     }
 
