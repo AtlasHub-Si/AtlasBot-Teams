@@ -14,6 +14,7 @@ Cada equipe do catálogo é nomeada com **Cidades do Mundo** (Lisboa, Paris, Tó
 | **[SEO Growth Team](./teams/seo-growth)** | **Londres** · **Seul** · **Berlim** · **Roma** | `AtlasDesk-Suite` · `AtlasBot` | `SEOGROWTH` | [PDF](./public/media/seo-growth/blueprint-pt-br.pdf) |
 | **[Inbox & CRM Follow-up](./teams/inbox-follow-up)** | **Madri** · **Milão** | `AtlasDesk-Suite CRM` · `AtlasBot` | `FOLLOWUPCRM` | [PDF](./public/media/inbox-follow-up/blueprint-pt-br.pdf) |
 | **[Competitor Watch](./teams/competitor-watch)** | **Viena** · **Singapura** | `AtlasHQ` · `AtlasDesk-Suite` · `AtlasBot` | `COMPWATCH` | [PDF](./public/media/competitor-watch/blueprint-pt-br.pdf) |
+| **[Community Growth & Lead Desk](./teams/community-growth-desk)** | **Rio** · **Dublin** · **Genebra** · **Oslo** | `AtlasDesk-Suite CRM` · `AtlasBot` · `AtlasHQ` | `COMUNIDADE` | [Playbook](./packages/community-growth-desk.md) |
 
 ---
 

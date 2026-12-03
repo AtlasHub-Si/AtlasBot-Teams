@@ -9,6 +9,7 @@ const LOCAL_ICONS: Record<string, string> = {
 };
 
 const CONNECTOR_DOMAINS: Record<string, string> = {
+  discord: "discord.com",
   email: "gmail.com",
   github: "github.com",
   gmail: "gmail.com",
@@ -18,11 +19,16 @@ const CONNECTOR_DOMAINS: Record<string, string> = {
   googledocs: "docs.google.com",
   googledrive: "drive.google.com",
   googlesheets: "sheets.google.com",
+  hotmart: "hotmart.com",
+  instagram: "instagram.com",
   notion: "notion.so",
   slack: "slack.com",
+  stripe: "stripe.com",
   telegram: "telegram.org",
   whatsapp: "whatsapp.com",
+  whop: "whop.com",
   x: "x.com",
+  youtube: "youtube.com",
 };
 
 export default function ConnectorIcon({

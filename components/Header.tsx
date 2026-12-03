@@ -1,5 +1,9 @@
 import Link from "next/link";
+import { Star } from "lucide-react";
+import GitHubMark from "@/components/GitHubMark";
 import ThemeToggle from "@/components/ThemeToggle";
+
+const REPO_URL = "https://github.com/AtlasHub-Si/AtlasBot-Teams";
 
 export default function Header() {
   return (
@@ -14,6 +18,17 @@ export default function Header() {
           <Link href="/">Equipes</Link>
           <Link href="/publish">Contribuir</Link>
           <a href="https://atlashub.si" target="_blank" rel="noreferrer">AtlasHub.SI ↗</a>
+          <a
+            href={REPO_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="gh-star-btn"
+            title="Dê uma estrela e contribua no GitHub"
+          >
+            <GitHubMark size={15} />
+            <span>Star no GitHub</span>
+            <Star size={13} className="gh-star-icon" aria-hidden="true" />
+          </a>
           <ThemeToggle />
         </div>
       </nav>

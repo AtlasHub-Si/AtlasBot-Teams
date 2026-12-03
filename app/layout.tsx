@@ -10,12 +10,13 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 const themeScript = `try{document.documentElement.dataset.theme=localStorage.getItem("atlasbot-teams-theme")==="light"?"light":"dark"}catch{document.documentElement.dataset.theme="dark"}`;
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://teams.atlashub.si"),
   title: {
     default: "AtlasBot-Teams — Equipes de Agentes IA da AtlasHub.SI",
     template: "%s · AtlasBot-Teams",
   },
   description:
-    "Catálogo público de equipes de agentes de IA (Cidades do Mundo) prontas para AtlasBot, AtlasDesk-Suite e AtlasHQ — com Blueprint PDF, Infográficos 4K e Reels.",
+    "Catálogo público open-source (MIT) de equipes de agentes de IA (Cidades do Mundo) prontas para AtlasBot, AtlasDesk-Suite e AtlasHQ.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

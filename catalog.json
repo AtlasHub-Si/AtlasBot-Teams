@@ -86,6 +86,83 @@
       ]
     },
     {
+      "slug": "community-growth-desk",
+      "name": "Community Growth & Lead Desk",
+      "summary": "Captação por comentários ('Escreva XXXX'), CRM no AtlasDesk-Suite, onboarding Whop/Hotmart/Discord e pulso semanal da comunidade.",
+      "category": "Comunidade & Captação",
+      "ecosystem": [
+        "AtlasDesk-Suite CRM",
+        "AtlasBot",
+        "AtlasHQ"
+      ],
+      "triggerCode": "COMUNIDADE",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Captação automática via comentários ('Escreva MARKETING100X'): entrega o Blueprint/link por DM em segundos sem trabalho manual.",
+      "setupMinutes": 6,
+      "package": "packages/community-growth-desk.md",
+      "manifest": "teams/community-growth-desk/team.atlasteam.json",
+      "readme": "teams/community-growth-desk/README.md",
+      "folder": "teams/community-growth-desk",
+      "main": "teams/community-growth-desk/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 4,
+      "skills": [
+        "teams/community-growth-desk/skills/comment-to-crm-capture/SKILL.md",
+        "teams/community-growth-desk/skills/community-pulse-report/SKILL.md",
+        "teams/community-growth-desk/skills/member-onboarding-sync/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "AtlasDesk-Suite CRM",
+          "AtlasHQ (Governança)",
+          "Meta / ManyChat (Comentários & DM)",
+          "Whop / Hotmart / Stripe",
+          "Discord / AtlasClub"
+        ]
+      },
+      "media": {
+        "infographic": null,
+        "reel": null,
+        "blueprintPdf": null
+      },
+      "avatars": [
+        {
+          "key": "rio",
+          "name": "Rio",
+          "title": "Social Trigger & Comment Concierge",
+          "color": "pink",
+          "avatarPreset": "flow",
+          "picture": "/avatars/flow.png"
+        },
+        {
+          "key": "dublin",
+          "name": "Dublin",
+          "title": "Lead Qualifier & AtlasDesk CRM Ops",
+          "color": "cyan",
+          "avatarPreset": "shield",
+          "picture": "/avatars/shield.png"
+        },
+        {
+          "key": "genebra",
+          "name": "Genebra",
+          "title": "Member Onboarding & Revenue Ops",
+          "color": "blue",
+          "avatarPreset": "guide",
+          "picture": "/avatars/guide.png"
+        },
+        {
+          "key": "oslo",
+          "name": "Oslo",
+          "title": "Community Pulse & Retention Analyst",
+          "color": "green",
+          "avatarPreset": "analyst",
+          "picture": "/avatars/analyst.png"
+        }
+      ]
+    },
+    {
       "slug": "competitor-watch",
       "name": "Competitor Watch",
       "summary": "Monitoramento ético de sinais públicos e briefs de decisão calmos no AtlasHQ — sem pânico nem ruído cosmético.",

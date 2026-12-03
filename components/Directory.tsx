@@ -1,10 +1,11 @@
 "use client";
 
-import { ArrowUpRight, FileText, Hash, Play, Search, ShieldCheck, Sparkles, Users } from "lucide-react";
+import { ArrowUpRight, FileText, Hash, Play, Search, ShieldCheck, Sparkles, Star, Users } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import AtlasAvatar from "@/components/AtlasAvatar";
 import ConnectorIcon from "@/components/ConnectorIcon";
+import GitHubMark from "@/components/GitHubMark";
 
 export interface DirectoryEntry {
   id: string;
@@ -247,18 +248,29 @@ export default function Directory({ entries }: { entries: DirectoryEntry[] }) {
       <section className="community-banner">
         <div className="community-copy">
           <span className="banner-kicker">
-            <ShieldCheck size={15} aria-hidden="true" /> COMUNIDADE ATLASHUB &amp; ATLASCLUB
+            <ShieldCheck size={15} aria-hidden="true" /> OPEN SOURCE (LICENÇA MIT) · COMUNIDADE ATLASHUB &amp; ATLASCLUB
           </span>
-          <h2>Receba os projetos completos, adapte ou publique sua própria equipe</h2>
+          <h2>Ajude o AtlasBot-Teams a crescer: dê uma estrela no GitHub e participe</h2>
           <p>
-            Cada equipe inclui manifesto instalável (<code>.atlasteam.json</code>), prompt completo para o Chefe de
-            Gabinete do <strong>AtlasBot</strong>, infográficos 4K e dossiê executivo em PDF. Contribua via GitHub ou
-            comente o código do projeto nas redes da <strong>AtlasHub.SI</strong>.
+            Projeto público sob <strong>Licença MIT</strong>. Cada equipe inclui manifesto instalável (
+            <code>.atlasteam.json</code>), prompt completo para o Chefe de Gabinete do <strong>AtlasBot</strong>,
+            infográficos 4K e dossiê executivo em PDF. Dê uma estrela no GitHub, faça um fork, proponha novas Cidades ou
+            envie um Pull Request!
           </p>
         </div>
         <div className="community-actions">
-          <Link href="/publish" className="btn btn-primary">
-            Publicar Nova Equipe →
+          <a
+            href="https://github.com/AtlasHub-Si/AtlasBot-Teams"
+            target="_blank"
+            rel="noreferrer"
+            className="btn btn-primary"
+          >
+            <GitHubMark size={16} />
+            <span>Dar Estrela no GitHub</span>
+            <Star size={14} aria-hidden="true" />
+          </a>
+          <Link href="/publish" className="btn btn-secondary">
+            Como Contribuir →
           </Link>
         </div>
       </section>

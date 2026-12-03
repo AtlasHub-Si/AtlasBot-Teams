@@ -1,5 +1,8 @@
 import Link from "next/link";
-import { ArrowLeft, GitPullRequest, ShieldCheck, Terminal } from "lucide-react";
+import { ArrowLeft, GitPullRequest, ShieldCheck, Star, Terminal } from "lucide-react";
+import GitHubMark from "@/components/GitHubMark";
+
+const REPO_URL = "https://github.com/AtlasHub-Si/AtlasBot-Teams";
 
 export default function PublishPage() {
   return (
@@ -15,10 +18,24 @@ export default function PublishPage() {
       <section className="detail-hero-card">
         <h1>Publique uma nova Equipe no AtlasBot-Teams</h1>
         <p className="detail-summary">
-          O <strong>AtlasBot-Teams</strong> é um catálogo público mantido pela <strong>AtlasHub.SI</strong>. Qualquer
-          membro da comunidade pode propor uma nova equipe com agentes nomeados por Cidades do Mundo, skills em Markdown
-          e guardrails claros de aprovação humana.
+          O <strong>AtlasBot-Teams</strong> é um catálogo público open-source sob{" "}
+          <a href={`${REPO_URL}/blob/main/LICENSE`} target="_blank" rel="noreferrer" className="text-link">
+            Licença MIT
+          </a>
+          , mantido pela <strong>AtlasHub.SI</strong>. Qualquer membro da comunidade pode propor uma nova equipe com
+          agentes nomeados por Cidades do Mundo, skills em Markdown e guardrails claros de aprovação humana.
         </p>
+
+        <div className="detail-actions" style={{ marginTop: 14 }}>
+          <a href={REPO_URL} target="_blank" rel="noreferrer" className="btn btn-primary">
+            <GitHubMark size={16} />
+            <span>Dar Estrela &amp; Fazer Fork no GitHub</span>
+            <Star size={14} />
+          </a>
+          <a href={`${REPO_URL}/blob/main/LICENSE`} target="_blank" rel="noreferrer" className="btn btn-secondary">
+            Ver Licença MIT
+          </a>
+        </div>
 
         <div className="two-col-section" style={{ marginTop: 24 }}>
           <div className="panel-card">
@@ -44,8 +61,12 @@ export default function PublishPage() {
         <div className="trigger-callout" style={{ marginTop: 20 }}>
           <GitPullRequest size={16} />
           <span>
-            Envie um Pull Request para o repositório público <strong>AtlasBot-Teams</strong> no GitHub. Equipes
-            aprovadas recebem geração automática do Infográfico 4K, Reel 45s e Blueprint Executivo em PDF.
+            Envie um Pull Request em{" "}
+            <a href={REPO_URL} target="_blank" rel="noreferrer" className="text-link">
+              github.com/AtlasHub-Si/AtlasBot-Teams
+            </a>
+            . Equipes aprovadas entram automaticamente no portal <strong>teams.atlashub.si</strong> e podem receber
+            geração do Infográfico 4K, Reel 45s e Blueprint PDF.
           </span>
         </div>
       </section>
