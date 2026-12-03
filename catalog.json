@@ -617,6 +617,77 @@
           "picture": "/avatars/cities/zurique.png"
         }
       ]
+    },
+    {
+      "slug": "atlas-media-studio",
+      "name": "Atlas Media Studio",
+      "summary": "Task force audiovisual de custo zero que opera múltiplos canais temáticos (AtlasHub, AtlasNews, AtlasNews-Gaming, AtlasAcademy) com pesquisa, montagem FFmpeg/Python, QA visual e distribuição multicanal após aprovação humana.",
+      "category": "Mídia & Vídeo",
+      "ecosystem": [
+        "AtlasDesk-Suite",
+        "AtlasBot",
+        "AtlasHQ"
+      ],
+      "triggerCode": "MEDIASTUDIO",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Transformar links, carrosséis ou temas (2–10 min) em vídeos 9:16/4:5/16:9 com rodapé animado, tela embutida, avatar flutuante e fila de validação humana.",
+      "setupMinutes": 5,
+      "package": "packages/atlas-media-studio.md",
+      "manifest": "teams/atlas-media-studio/team.atlasteam.json",
+      "readme": "teams/atlas-media-studio/README.md",
+      "folder": "teams/atlas-media-studio",
+      "main": "teams/atlas-media-studio/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 4,
+      "skills": [
+        "teams/atlas-media-studio/skills/intake-and-channel-routing/SKILL.md",
+        "teams/atlas-media-studio/skills/research-and-timeline-curation/SKILL.md",
+        "teams/atlas-media-studio/skills/ffmpeg-studio-production/SKILL.md",
+        "teams/atlas-media-studio/skills/multichannel-studio-distribution/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "AtlasDesk-Suite (Mídia & Aprovação)",
+          "Google Drive (ATLAS_MEDIA_STUDIO)",
+          "Composio (IG/FB) & Metricool (TikTok/YouTube)"
+        ]
+      },
+      "avatars": [
+        {
+          "key": "lisboa",
+          "name": "Lisboa",
+          "title": "AMS Director & Intake Strategist",
+          "color": "blue",
+          "avatarPreset": "guide",
+          "picture": "/avatars/cities/lisboa.png"
+        },
+        {
+          "key": "berlim",
+          "name": "Berlim",
+          "title": "Editorial Researcher & Documentary Planner",
+          "color": "cyan",
+          "avatarPreset": "analyst",
+          "picture": "/avatars/cities/berlim.png"
+        },
+        {
+          "key": "milao",
+          "name": "Milão",
+          "title": "FFmpeg Production & Visual QA Engineer",
+          "color": "purple",
+          "avatarPreset": "creator",
+          "picture": "/avatars/cities/milao.png"
+        },
+        {
+          "key": "toquio",
+          "name": "Tóquio",
+          "title": "Multi-Channel Distributor",
+          "color": "pink",
+          "avatarPreset": "flow",
+          "picture": "/avatars/cities/toquio.png"
+        }
+      ]
     }
   ]
 }
