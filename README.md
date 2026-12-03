@@ -15,6 +15,9 @@ Cada equipe do catálogo é nomeada com **Cidades do Mundo** (Lisboa, Paris, Tó
 | **[Inbox & CRM Follow-up](./teams/inbox-follow-up)** | **Madri** · **Milão** | `AtlasDesk-Suite CRM` · `AtlasBot` | `FOLLOWUPCRM` | [PDF](./public/media/inbox-follow-up/blueprint-pt-br.pdf) |
 | **[Competitor Watch](./teams/competitor-watch)** | **Viena** · **Singapura** | `AtlasHQ` · `AtlasDesk-Suite` · `AtlasBot` | `COMPWATCH` | [PDF](./public/media/competitor-watch/blueprint-pt-br.pdf) |
 | **[Community Growth & Lead Desk](./teams/community-growth-desk)** | **Rio** · **Dublin** · **Genebra** · **Oslo** | `AtlasDesk-Suite CRM` · `AtlasBot` · `AtlasHQ` | `COMUNIDADE` | [Playbook](./packages/community-growth-desk.md) |
+| **[Video Repurposing Studio](./teams/video-repurposing)** | **Los Angeles** · **Sydney** · **Toronto** | `AtlasDesk-Suite` · `AtlasBot` | `VIDEOCORTES` | [Playbook](./packages/video-repurposing.md) |
+| **[Community & Reddit Lead Miner](./teams/reddit-lead-miner)** | **Amsterdã** · **Austin** | `AtlasDesk-Suite CRM` · `AtlasBot` | `LEADRADAR` | [Playbook](./packages/reddit-lead-miner.md) |
+| **[Full-Stack Engineering Squad](./teams/engineering)** | **São Francisco** · **Berlim** · **Zurique** · **Madri** | `AtlasBot` · `AtlasHQ` · `AtlasDesk-Suite` | `ENGENHARIA` | [Playbook](./packages/engineering.md) |
 
 ---
 

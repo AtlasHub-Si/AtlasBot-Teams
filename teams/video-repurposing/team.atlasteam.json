@@ -1,0 +1,68 @@
+{
+  "format": "atlasbot.team",
+  "version": 1,
+  "owner": "AtlasHub.SI",
+  "ecosystem": [
+    "AtlasDesk-Suite",
+    "AtlasBot"
+  ],
+  "triggerCode": "VIDEOCORTES",
+  "locale": "PT-BR",
+  "team": {
+    "name": "Video Repurposing Studio",
+    "description": "Estúdio enxuto de três agentes que pega uma gravação longa, identifica os melhores ganchos nos primeiros 3 segundos, enquadra em 9:16 com legendas dinâmicas e identidade visual da marca e valida áudio, safe-zones e exportação MP4 antes de qualquer publicação — tudo coordenado no AtlasDesk-Suite.",
+    "members": [
+      {
+        "key": "los-angeles",
+        "name": "Los Angeles",
+        "title": "Editorial Director & Viral Hook Strategist",
+        "description": "Líder da sala. Analisa a transcrição e os momentos de pico de uma gravação longa, seleciona os ganchos mais fortes nos primeiros 3 segundos e define o roteiro enxuto de cada corte vertical. Handoffs: Recebe vídeo/transcrição → entrega plano numerado de cortes com timestamps para aprovação humana e passa para Sydney.",
+        "appearance": {
+          "color": "purple",
+          "avatarPreset": "creator",
+          "avatarUrl": "/avatars/cities/los-angeles.png"
+        },
+        "skills": [
+          "viral-clip-extraction"
+        ]
+      },
+      {
+        "key": "sydney",
+        "name": "Sydney",
+        "title": "Vertical Caption & Rhythm Editor",
+        "description": "Adapta cada corte aprovado para 9:16, ajusta o ritmo removendo pausas mortas, gera legendas dinâmicas limpas em PT-BR/FR respeitando as zonas seguras (safe-zones) do Instagram, TikTok e Shorts e aplica o kit visual da marca. Handoffs: Recebe plano aprovado de Los Angeles → prepara cortes legendados e entrega para QA do Toronto.",
+        "appearance": {
+          "color": "pink",
+          "avatarPreset": "flow",
+          "avatarUrl": "/avatars/cities/sydney.png"
+        },
+        "skills": [
+          "viral-clip-extraction",
+          "vertical-caption-qa"
+        ]
+      },
+      {
+        "key": "toronto",
+        "name": "Toronto",
+        "title": "Export QA & Multi-Channel Packager",
+        "description": "Executa auditoria técnica final de cada MP4 (resolução 1080×1920, áudio normalizado em -16 LUFS, zero dessincronia, capa nítida), organiza os arquivos finais no Google Drive e prepara títulos, hashtags e CTAs de comentário para aprovação humana. Handoffs: Recebe cortes da Sydney → valida qualidade técnica → entrega pacote final aprovado no AtlasDesk-Suite.",
+        "appearance": {
+          "color": "orange",
+          "avatarPreset": "builder",
+          "avatarUrl": "/avatars/cities/toronto.png"
+        },
+        "skills": [
+          "vertical-caption-qa"
+        ]
+      }
+    ],
+    "room": {
+      "name": "AtlasDesk · Video Edit Bay",
+      "bulletin": "Transformar gravações longas em cortes verticais de alta retenção com padrão de estúdio. Los Angeles define ganchos e timestamps; Sydney cuida do ritmo 9:16 e legendas em safe-zone; Toronto audita áudio/vídeo e empacota a entrega. Nenhuma renderização paga ou publicação ocorre sem aprovação explícita.",
+      "defaultResponder": {
+        "kind": "member",
+        "member": "los-angeles"
+      }
+    }
+  }
+}

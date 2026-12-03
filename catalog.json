@@ -222,6 +222,81 @@
       ]
     },
     {
+      "slug": "engineering",
+      "name": "Full-Stack Engineering Squad",
+      "summary": "Planeje, construa, revise segurança, teste e entregue software em produção com donos claros e governança no AtlasHQ.",
+      "category": "Engenharia & Produto",
+      "ecosystem": [
+        "AtlasBot",
+        "AtlasHQ",
+        "AtlasDesk-Suite"
+      ],
+      "triggerCode": "ENGENHARIA",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Transformar requisitos de produto em especificações técnicas enxutas com trade-offs explícitos antes de codar.",
+      "setupMinutes": 6,
+      "package": "packages/engineering.md",
+      "manifest": "teams/engineering/team.atlasteam.json",
+      "readme": "teams/engineering/README.md",
+      "folder": "teams/engineering",
+      "main": "teams/engineering/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 4,
+      "skills": [
+        "teams/engineering/skills/architecture-spec/SKILL.md",
+        "teams/engineering/skills/implementation-review/SKILL.md",
+        "teams/engineering/skills/release-readiness/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "GitHub",
+          "AtlasHQ (Governança)",
+          "Slack / Notificações"
+        ]
+      },
+      "media": {
+        "infographic": null,
+        "reel": null,
+        "blueprintPdf": null
+      },
+      "avatars": [
+        {
+          "key": "sao-francisco",
+          "name": "São Francisco",
+          "title": "Tech Lead & System Architect",
+          "color": "blue",
+          "avatarPreset": "builder",
+          "picture": "/avatars/cities/sao-francisco.png"
+        },
+        {
+          "key": "berlim",
+          "name": "Berlim",
+          "title": "Backend & Full-Stack Engineer",
+          "color": "orange",
+          "avatarPreset": "builder",
+          "picture": "/avatars/cities/berlim.png"
+        },
+        {
+          "key": "zurique",
+          "name": "Zurique",
+          "title": "QA, Performance & Verification Analyst",
+          "color": "green",
+          "avatarPreset": "analyst",
+          "picture": "/avatars/cities/zurique.png"
+        },
+        {
+          "key": "madri",
+          "name": "Madri",
+          "title": "Security, Review & Release Gatekeeper",
+          "color": "cyan",
+          "avatarPreset": "shield",
+          "picture": "/avatars/cities/madri.png"
+        }
+      ]
+    },
+    {
       "slug": "inbox-follow-up",
       "name": "Inbox & CRM Follow-up",
       "summary": "Triagem inteligente de conversas + rascunhos ancorados no AtlasDesk-Suite CRM com zero envio automático.",
@@ -275,6 +350,63 @@
           "color": "pink",
           "avatarPreset": "flow",
           "picture": "/avatars/cities/milao.png"
+        }
+      ]
+    },
+    {
+      "slug": "reddit-lead-miner",
+      "name": "Community & Reddit Lead Miner",
+      "summary": "Descubra conversas públicas de alta intenção, qualifique pelo ICP com evidência e prepare respostas úteis sem spam.",
+      "category": "Vendas & CRM",
+      "ecosystem": [
+        "AtlasDesk-Suite CRM",
+        "AtlasBot"
+      ],
+      "triggerCode": "LEADRADAR",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Localizar semanalmente conversas públicas de alta intenção de compra com URL, data e citação verificável.",
+      "setupMinutes": 4,
+      "package": "packages/reddit-lead-miner.md",
+      "manifest": "teams/reddit-lead-miner/team.atlasteam.json",
+      "readme": "teams/reddit-lead-miner/README.md",
+      "folder": "teams/reddit-lead-miner",
+      "main": "teams/reddit-lead-miner/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 2,
+      "skills": [
+        "teams/reddit-lead-miner/skills/lead-qualification/SKILL.md",
+        "teams/reddit-lead-miner/skills/safe-outreach-draft/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "AtlasDesk-Suite CRM",
+          "Google Sheets",
+          "Slack / Alertas AtlasDesk"
+        ]
+      },
+      "media": {
+        "infographic": null,
+        "reel": null,
+        "blueprintPdf": null
+      },
+      "avatars": [
+        {
+          "key": "amsterda",
+          "name": "Amsterdã",
+          "title": "Public Intent Researcher",
+          "color": "cyan",
+          "avatarPreset": "analyst",
+          "picture": "/avatars/cities/amsterda.png"
+        },
+        {
+          "key": "austin",
+          "name": "Austin",
+          "title": "Safe Outreach & Value Writer",
+          "color": "orange",
+          "avatarPreset": "guide",
+          "picture": "/avatars/cities/austin.png"
         }
       ]
     },
@@ -350,6 +482,71 @@
           "color": "purple",
           "avatarPreset": "creator",
           "picture": "/avatars/cities/roma.png"
+        }
+      ]
+    },
+    {
+      "slug": "video-repurposing",
+      "name": "Video Repurposing Studio",
+      "summary": "Transforme gravações longas (YouTube, podcasts, lives) em cortes verticais 9:16 legendados e MP4s verificados.",
+      "category": "Mídia & Vídeo",
+      "ecosystem": [
+        "AtlasDesk-Suite",
+        "AtlasBot"
+      ],
+      "triggerCode": "VIDEOCORTES",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Transformar 1 gravação longa de 30–60 min em 5 a 10 cortes verticais 9:16 prontos para Reels, Shorts e TikTok.",
+      "setupMinutes": 5,
+      "package": "packages/video-repurposing.md",
+      "manifest": "teams/video-repurposing/team.atlasteam.json",
+      "readme": "teams/video-repurposing/README.md",
+      "folder": "teams/video-repurposing",
+      "main": "teams/video-repurposing/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 3,
+      "skills": [
+        "teams/video-repurposing/skills/vertical-caption-qa/SKILL.md",
+        "teams/video-repurposing/skills/viral-clip-extraction/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "AtlasDesk-Suite (Mídia & Aprovação)",
+          "Google Drive",
+          "YouTube / Social"
+        ]
+      },
+      "media": {
+        "infographic": null,
+        "reel": null,
+        "blueprintPdf": null
+      },
+      "avatars": [
+        {
+          "key": "los-angeles",
+          "name": "Los Angeles",
+          "title": "Editorial Director & Viral Hook Strategist",
+          "color": "purple",
+          "avatarPreset": "creator",
+          "picture": "/avatars/cities/los-angeles.png"
+        },
+        {
+          "key": "sydney",
+          "name": "Sydney",
+          "title": "Vertical Caption & Rhythm Editor",
+          "color": "pink",
+          "avatarPreset": "flow",
+          "picture": "/avatars/cities/sydney.png"
+        },
+        {
+          "key": "toronto",
+          "name": "Toronto",
+          "title": "Export QA & Multi-Channel Packager",
+          "color": "orange",
+          "avatarPreset": "builder",
+          "picture": "/avatars/cities/toronto.png"
         }
       ]
     }

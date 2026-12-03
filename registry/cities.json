@@ -85,7 +85,8 @@
       "status": "active",
       "roleDomain": "Analytics, Dados, ROI & Auditoria de Decisão",
       "teams": [
-        "100x-marketing"
+        "100x-marketing",
+        "engineering"
       ],
       "color": "green",
       "paletteHex": "#10B981",
@@ -108,7 +109,8 @@
       "status": "active",
       "roleDomain": "Engenharia, Arquitetura Técnica & SEO Técnico",
       "teams": [
-        "seo-growth"
+        "seo-growth",
+        "engineering"
       ],
       "color": "orange",
       "paletteHex": "#F59E0B",
@@ -131,7 +133,8 @@
       "status": "active",
       "roleDomain": "Operações Comerciais, CRM & Higiene de Pipeline",
       "teams": [
-        "inbox-follow-up"
+        "inbox-follow-up",
+        "engineering"
       ],
       "color": "cyan",
       "paletteHex": "#06B6D4",
@@ -380,8 +383,8 @@
     {
       "key": "los-angeles",
       "name": "Los Angeles",
-      "tier": "reserved",
-      "status": "planned",
+      "tier": "specialist",
+      "status": "active",
       "roleDomain": "Seleção de Cortes Virais & Storytelling de Vídeo",
       "teams": [
         "video-repurposing"
@@ -403,8 +406,8 @@
     {
       "key": "sydney",
       "name": "Sydney",
-      "tier": "reserved",
-      "status": "planned",
+      "tier": "specialist",
+      "status": "active",
       "roleDomain": "Legendas Dinâmicas, Ritmo & Adaptação Vertical 9:16",
       "teams": [
         "video-repurposing"
@@ -426,8 +429,8 @@
     {
       "key": "toronto",
       "name": "Toronto",
-      "tier": "reserved",
-      "status": "planned",
+      "tier": "specialist",
+      "status": "active",
       "roleDomain": "QA Audiovisual & Exportação Multiplataforma",
       "teams": [
         "video-repurposing"
@@ -449,8 +452,8 @@
     {
       "key": "amsterda",
       "name": "Amsterdã",
-      "tier": "reserved",
-      "status": "planned",
+      "tier": "specialist",
+      "status": "active",
       "roleDomain": "Radar Público de Conversas & Intenção (Reddit/Comunidades)",
       "teams": [
         "reddit-lead-miner"
@@ -472,8 +475,8 @@
     {
       "key": "austin",
       "name": "Austin",
-      "tier": "reserved",
-      "status": "planned",
+      "tier": "specialist",
+      "status": "active",
       "roleDomain": "Outreach Seguro & Respostas Úteis Sem Spam",
       "teams": [
         "reddit-lead-miner"
@@ -495,8 +498,8 @@
     {
       "key": "sao-francisco",
       "name": "São Francisco",
-      "tier": "reserved",
-      "status": "planned",
+      "tier": "specialist",
+      "status": "active",
       "roleDomain": "Arquiteto de Software & Tech Lead",
       "teams": [
         "engineering"
