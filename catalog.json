@@ -549,6 +549,74 @@
           "picture": "/avatars/cities/toronto.png"
         }
       ]
+    },
+    {
+      "slug": "youtube-social-studio",
+      "name": "YouTube & Social Channel Studio",
+      "summary": "Gerencie canais YouTube e redes sociais de ponta a ponta: pauta, roteiro, packaging/CTR, SEO, cross-post e revisão semanal de retenção.",
+      "category": "Mídia & Vídeo",
+      "ecosystem": [
+        "AtlasDesk-Suite",
+        "AtlasBot",
+        "AtlasHQ"
+      ],
+      "triggerCode": "YOUTUBESTUDIO",
+      "locale": "PT-BR",
+      "featured": true,
+      "outcome": "Transformar 1 pauta semanal em pacote completo de YouTube (5 títulos CTR, 3 conceitos de thumbnail, gancho de 30s e roteiro estruturado).",
+      "setupMinutes": 5,
+      "package": "packages/youtube-social-studio.md",
+      "manifest": "teams/youtube-social-studio/team.atlasteam.json",
+      "readme": "teams/youtube-social-studio/README.md",
+      "folder": "teams/youtube-social-studio",
+      "main": "teams/youtube-social-studio/team.md",
+      "kind": "department",
+      "author": "AtlasHub.SI",
+      "members": 3,
+      "skills": [
+        "teams/youtube-social-studio/skills/channel-retention-review/SKILL.md",
+        "teams/youtube-social-studio/skills/multi-channel-publish-kit/SKILL.md",
+        "teams/youtube-social-studio/skills/youtube-packaging-brief/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "AtlasDesk-Suite (Mídia & Aprovação)",
+          "YouTube Studio / Analytics",
+          "Google Drive",
+          "Instagram / TikTok / LinkedIn / X"
+        ]
+      },
+      "media": {
+        "infographic": null,
+        "reel": null,
+        "blueprintPdf": null
+      },
+      "avatars": [
+        {
+          "key": "los-angeles",
+          "name": "Los Angeles",
+          "title": "Channel Director & Packaging Strategist",
+          "color": "purple",
+          "avatarPreset": "creator",
+          "picture": "/avatars/cities/los-angeles.png"
+        },
+        {
+          "key": "toquio",
+          "name": "Tóquio",
+          "title": "YouTube SEO & Multi-Channel Operator",
+          "color": "pink",
+          "avatarPreset": "flow",
+          "picture": "/avatars/cities/toquio.png"
+        },
+        {
+          "key": "zurique",
+          "name": "Zurique",
+          "title": "Retention, CTR & Audience Analyst",
+          "color": "green",
+          "avatarPreset": "analyst",
+          "picture": "/avatars/cities/zurique.png"
+        }
+      ]
     }
   ]
 }

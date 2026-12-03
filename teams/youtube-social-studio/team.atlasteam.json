@@ -1,0 +1,68 @@
+{
+  "format": "atlasbot.team",
+  "version": 1,
+  "owner": "AtlasHub.SI",
+  "ecosystem": [
+    "AtlasDesk-Suite",
+    "AtlasBot",
+    "AtlasHQ"
+  ],
+  "triggerCode": "YOUTUBESTUDIO",
+  "locale": "PT-BR",
+  "team": {
+    "name": "YouTube & Social Channel Studio",
+    "description": "Equipe enxuta de três agentes que opera seu canal YouTube e redes sociais (Instagram, TikTok, LinkedIn e X) como um estúdio profissional: pesquisa pautas e outliers, cria roteiros com ganchos fortes e conceitos de thumbnail, prepara SEO completo e adaptações nativas por rede, e audita CTR e retenção toda semana — sempre com aprovação humana antes de publicar.",
+    "members": [
+      {
+        "key": "los-angeles",
+        "name": "Los Angeles",
+        "title": "Channel Director & Packaging Strategist",
+        "description": "Líder da sala. Define pautas de alto potencial baseadas em outliers do nicho, cria o packaging antes do roteiro (5 títulos CTR + 3 conceitos de thumbnail + gancho dos primeiros 30s) e estrutura o roteiro completo para aprovação humana antes de passar para Tóquio.",
+        "appearance": {
+          "color": "purple",
+          "avatarPreset": "creator",
+          "avatarUrl": "/avatars/cities/los-angeles.png"
+        },
+        "skills": [
+          "youtube-packaging-brief"
+        ]
+      },
+      {
+        "key": "toquio",
+        "name": "Tóquio",
+        "title": "YouTube SEO & Multi-Channel Operator",
+        "description": "Recebe o roteiro/vídeo aprovado de Los Angeles, monta o pacote completo de SEO para YouTube (descrição, capítulos, tags, pin comment com código #TRIGGER) e adapta o conteúdo nativamente para Shorts, Reels, TikTok, LinkedIn e X no calendário editorial.",
+        "appearance": {
+          "color": "pink",
+          "avatarPreset": "flow",
+          "avatarUrl": "/avatars/cities/toquio.png"
+        },
+        "skills": [
+          "multi-channel-publish-kit"
+        ]
+      },
+      {
+        "key": "zurique",
+        "name": "Zurique",
+        "title": "Retention, CTR & Audience Analyst",
+        "description": "Analisa semanalmente CTR, duração média, queda de retenção nos primeiros 30s, performance por rede social e perguntas recorrentes nos comentários — transformando métricas em 3 decisões objetivas para a pauta da semana seguinte.",
+        "appearance": {
+          "color": "green",
+          "avatarPreset": "analyst",
+          "avatarUrl": "/avatars/cities/zurique.png"
+        },
+        "skills": [
+          "channel-retention-review"
+        ]
+      }
+    ],
+    "room": {
+      "name": "AtlasDesk · YouTube & Social Studio",
+      "bulletin": "Operação enxuta de canais YouTube e redes sociais (Reels, Shorts, TikTok, LinkedIn, X). Los Angeles define pauta, packaging (título + thumbnail) e roteiro; Tóquio executa SEO YouTube, adaptações nativas e calendário; Zurique audita CTR, retenção e comentários toda semana. Nenhuma publicação ocorre sem aprovação humana explícita.",
+      "defaultResponder": {
+        "kind": "member",
+        "member": "los-angeles"
+      }
+    }
+  }
+}
