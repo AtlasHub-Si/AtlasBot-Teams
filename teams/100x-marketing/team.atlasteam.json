@@ -21,7 +21,7 @@
         "appearance": {
           "color": "blue",
           "avatarPreset": "guide",
-          "avatarUrl": "/avatars/guide.png"
+          "avatarUrl": "/avatars/cities/lisboa.png"
         },
         "skills": [
           "positioning-brief"
@@ -35,7 +35,7 @@
         "appearance": {
           "color": "purple",
           "avatarPreset": "creator",
-          "avatarUrl": "/avatars/creator.png"
+          "avatarUrl": "/avatars/cities/paris.png"
         },
         "skills": [
           "positioning-brief",
@@ -50,7 +50,7 @@
         "appearance": {
           "color": "pink",
           "avatarPreset": "flow",
-          "avatarUrl": "/avatars/flow.png"
+          "avatarUrl": "/avatars/cities/toquio.png"
         },
         "skills": [
           "campaign-sprint"
@@ -64,7 +64,7 @@
         "appearance": {
           "color": "green",
           "avatarPreset": "analyst",
-          "avatarUrl": "/avatars/analyst.png"
+          "avatarUrl": "/avatars/cities/zurique.png"
         },
         "skills": [
           "experiment-review"

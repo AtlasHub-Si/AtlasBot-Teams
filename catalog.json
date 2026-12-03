@@ -57,7 +57,7 @@
           "title": "Growth Lead",
           "color": "blue",
           "avatarPreset": "guide",
-          "picture": "/avatars/guide.png"
+          "picture": "/avatars/cities/lisboa.png"
         },
         {
           "key": "paris",
@@ -65,7 +65,7 @@
           "title": "Creative & Copy Lead",
           "color": "purple",
           "avatarPreset": "creator",
-          "picture": "/avatars/creator.png"
+          "picture": "/avatars/cities/paris.png"
         },
         {
           "key": "toquio",
@@ -73,7 +73,7 @@
           "title": "Distribution Lead",
           "color": "pink",
           "avatarPreset": "flow",
-          "picture": "/avatars/flow.png"
+          "picture": "/avatars/cities/toquio.png"
         },
         {
           "key": "zurique",
@@ -81,7 +81,7 @@
           "title": "Growth Analyst",
           "color": "green",
           "avatarPreset": "analyst",
-          "picture": "/avatars/analyst.png"
+          "picture": "/avatars/cities/zurique.png"
         }
       ]
     },
@@ -134,7 +134,7 @@
           "title": "Social Trigger & Comment Concierge",
           "color": "pink",
           "avatarPreset": "flow",
-          "picture": "/avatars/flow.png"
+          "picture": "/avatars/cities/rio.png"
         },
         {
           "key": "dublin",
@@ -142,7 +142,7 @@
           "title": "Lead Qualifier & AtlasDesk CRM Ops",
           "color": "cyan",
           "avatarPreset": "shield",
-          "picture": "/avatars/shield.png"
+          "picture": "/avatars/cities/dublin.png"
         },
         {
           "key": "genebra",
@@ -150,7 +150,7 @@
           "title": "Member Onboarding & Revenue Ops",
           "color": "blue",
           "avatarPreset": "guide",
-          "picture": "/avatars/guide.png"
+          "picture": "/avatars/cities/genebra.png"
         },
         {
           "key": "oslo",
@@ -158,7 +158,7 @@
           "title": "Community Pulse & Retention Analyst",
           "color": "green",
           "avatarPreset": "analyst",
-          "picture": "/avatars/analyst.png"
+          "picture": "/avatars/cities/oslo.png"
         }
       ]
     },
@@ -209,7 +209,7 @@
           "title": "Competitive Researcher",
           "color": "cyan",
           "avatarPreset": "shield",
-          "picture": "/avatars/shield.png"
+          "picture": "/avatars/cities/viena.png"
         },
         {
           "key": "singapura",
@@ -217,7 +217,7 @@
           "title": "Strategy Analyst",
           "color": "green",
           "avatarPreset": "analyst",
-          "picture": "/avatars/analyst.png"
+          "picture": "/avatars/cities/singapura.png"
         }
       ]
     },
@@ -266,7 +266,7 @@
           "title": "Sales Operations Analyst",
           "color": "cyan",
           "avatarPreset": "shield",
-          "picture": "/avatars/shield.png"
+          "picture": "/avatars/cities/madri.png"
         },
         {
           "key": "milao",
@@ -274,7 +274,7 @@
           "title": "Follow-up Writer",
           "color": "pink",
           "avatarPreset": "flow",
-          "picture": "/avatars/flow.png"
+          "picture": "/avatars/cities/milao.png"
         }
       ]
     },
@@ -325,7 +325,7 @@
           "title": "SEO Strategist",
           "color": "blue",
           "avatarPreset": "guide",
-          "picture": "/avatars/guide.png"
+          "picture": "/avatars/cities/londres.png"
         },
         {
           "key": "seul",
@@ -333,7 +333,7 @@
           "title": "Keyword Researcher",
           "color": "green",
           "avatarPreset": "analyst",
-          "picture": "/avatars/analyst.png"
+          "picture": "/avatars/cities/seul.png"
         },
         {
           "key": "berlim",
@@ -341,7 +341,7 @@
           "title": "Technical SEO Auditor",
           "color": "orange",
           "avatarPreset": "builder",
-          "picture": "/avatars/builder.png"
+          "picture": "/avatars/cities/berlim.png"
         },
         {
           "key": "roma",
@@ -349,7 +349,7 @@
           "title": "SEO Content Editor",
           "color": "purple",
           "avatarPreset": "creator",
-          "picture": "/avatars/creator.png"
+          "picture": "/avatars/cities/roma.png"
         }
       ]
     }

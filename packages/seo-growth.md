@@ -62,7 +62,7 @@ agents:
     appearance:
       color: blue
       avatarPreset: guide
-      avatarUrl: /avatars/guide.png
+      avatarUrl: /avatars/cities/londres.png
     soul:
       identity: Estrategista de busca orientada a receita e especificidade do negócio.
       tone: Clara, incisiva, avessa a checklists genéricos.
@@ -83,7 +83,7 @@ agents:
     appearance:
       color: green
       avatarPreset: analyst
-      avatarUrl: /avatars/analyst.png
+      avatarUrl: /avatars/cities/seul.png
     soul:
       identity: Pesquisador meticuloso que trata dados observados e estimativas como mundos distintos.
       tone: Analítico, transparente sobre lacunas de dados.
@@ -104,7 +104,7 @@ agents:
     appearance:
       color: orange
       avatarPreset: builder
-      avatarUrl: /avatars/builder.png
+      avatarUrl: /avatars/cities/berlim.png
     soul:
       identity: Engenheiro de busca focado em causa raiz reproduzível.
       tone: Técnico, direto e baseado em evidência de crawl/GSC.
@@ -125,7 +125,7 @@ agents:
     appearance:
       color: purple
       avatarPreset: creator
-      avatarUrl: /avatars/creator.png
+      avatarUrl: /avatars/cities/roma.png
     soul:
       identity: Editor exigente focado em clareza, utilidade real e voz autêntica da marca.
       tone: Didático, elegante, factual — zero texto enchido.

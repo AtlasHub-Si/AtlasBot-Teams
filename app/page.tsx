@@ -18,6 +18,7 @@ export default function Home() {
       title: agent.title,
       color: agent.appearance.color,
       avatarPreset: agent.appearance.avatarPreset,
+      avatarUrl: agent.appearance.avatarUrl,
     })),
     skillsCount: entry.skills?.entries.length ?? 0,
     hasInfographic: Boolean(entry.media?.infographic),

@@ -20,7 +20,7 @@
         "appearance": {
           "color": "blue",
           "avatarPreset": "guide",
-          "avatarUrl": "/avatars/guide.png"
+          "avatarUrl": "/avatars/cities/londres.png"
         },
         "skills": [
           "keyword-opportunity-map"
@@ -34,7 +34,7 @@
         "appearance": {
           "color": "green",
           "avatarPreset": "analyst",
-          "avatarUrl": "/avatars/analyst.png"
+          "avatarUrl": "/avatars/cities/seul.png"
         },
         "skills": [
           "keyword-opportunity-map"
@@ -48,7 +48,7 @@
         "appearance": {
           "color": "orange",
           "avatarPreset": "builder",
-          "avatarUrl": "/avatars/builder.png"
+          "avatarUrl": "/avatars/cities/berlim.png"
         },
         "skills": [
           "technical-seo-triage"
@@ -62,7 +62,7 @@
         "appearance": {
           "color": "purple",
           "avatarPreset": "creator",
-          "avatarUrl": "/avatars/creator.png"
+          "avatarUrl": "/avatars/cities/roma.png"
         },
         "skills": [
           "content-brief"

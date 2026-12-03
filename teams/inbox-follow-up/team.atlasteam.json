@@ -20,7 +20,7 @@
         "appearance": {
           "color": "cyan",
           "avatarPreset": "shield",
-          "avatarUrl": "/avatars/shield.png"
+          "avatarUrl": "/avatars/cities/madri.png"
         },
         "skills": [
           "follow-up-triage"
@@ -34,7 +34,7 @@
         "appearance": {
           "color": "pink",
           "avatarPreset": "flow",
-          "avatarUrl": "/avatars/flow.png"
+          "avatarUrl": "/avatars/cities/milao.png"
         },
         "skills": [
           "specific-follow-up"

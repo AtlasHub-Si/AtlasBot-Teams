@@ -182,6 +182,14 @@ export function packageV1(folder, root) {
     ...(existsSync(join(mediaBase, "blueprint-pt-br.pdf")) ? { blueprintPdf: `/media/${slug}/blueprint-pt-br.pdf` } : {}),
   };
 
+  const resolveAvatarUrl = (agentKey, preset) => {
+    const safePreset = AVATAR_PRESETS.has(preset) ? preset : "guide";
+    if (existsSync(join(root, "public", "avatars", "cities", `${agentKey}.png`))) {
+      return `/avatars/cities/${agentKey}.png`;
+    }
+    return `/avatars/${safePreset}.png`;
+  };
+
   const agents = meta.agents.map((agent) => ({
     key: agent.key,
     name: agent.name.trim(),
@@ -191,7 +199,7 @@ export function packageV1(folder, root) {
     appearance: {
       color: color(agent.appearance?.color),
       avatarPreset: AVATAR_PRESETS.has(agent.appearance?.avatarPreset) ? agent.appearance.avatarPreset : "guide",
-      avatarUrl: `/avatars/${AVATAR_PRESETS.has(agent.appearance?.avatarPreset) ? agent.appearance.avatarPreset : "guide"}.png`,
+      avatarUrl: resolveAvatarUrl(agent.key, agent.appearance?.avatarPreset),
     },
     ...(agent.soul ? { soul: agent.soul } : {}),
     ...(Array.isArray(agent.skills) && agent.skills.length ? { skills: agent.skills } : {}),
@@ -309,7 +317,7 @@ Entregue um resultado objetivo ao usuário, separe fatos observados de hipótese
   return `${front}${body}`;
 }
 
-export function manifestV1(folder) {
+export function manifestV1(folder, root) {
   const { meta } = folder;
   const base = defaults(folder);
   const leader = meta.team?.leader ?? meta.chiefOfStaff ?? meta.agents[0].key;
@@ -325,18 +333,22 @@ export function manifestV1(folder) {
     team: {
       name: meta.name.trim(),
       description: base.summary,
-      members: meta.agents.map((agent) => ({
-        key: agent.key,
-        name: agent.name.trim(),
-        title: agent.title?.trim() || "Especialista",
-        description: agent.description?.trim() || "",
-        appearance: {
-          color: color(agent.appearance?.color),
-          avatarPreset: AVATAR_PRESETS.has(agent.appearance?.avatarPreset) ? agent.appearance.avatarPreset : "guide",
-          avatarUrl: `/avatars/${AVATAR_PRESETS.has(agent.appearance?.avatarPreset) ? agent.appearance.avatarPreset : "guide"}.png`,
-        },
-        skills: agent.skills ?? [],
-      })),
+      members: meta.agents.map((agent) => {
+        const preset = AVATAR_PRESETS.has(agent.appearance?.avatarPreset) ? agent.appearance.avatarPreset : "guide";
+        const hasCityAvatar = root && existsSync(join(root, "public", "avatars", "cities", `${agent.key}.png`));
+        return {
+          key: agent.key,
+          name: agent.name.trim(),
+          title: agent.title?.trim() || "Especialista",
+          description: agent.description?.trim() || "",
+          appearance: {
+            color: color(agent.appearance?.color),
+            avatarPreset: preset,
+            avatarUrl: hasCityAvatar ? `/avatars/cities/${agent.key}.png` : `/avatars/${preset}.png`,
+          },
+          skills: agent.skills ?? [],
+        };
+      }),
       room: {
         name: room ? room.name : `${meta.name.trim()} Room`,
         bulletin: room?.bulletin ?? "",
@@ -379,13 +391,14 @@ export function catalogEntry(folder, root) {
     },
     avatars: meta.agents.map((agent) => {
       const preset = AVATAR_PRESETS.has(agent.appearance?.avatarPreset) ? agent.appearance.avatarPreset : "guide";
+      const hasCityAvatar = existsSync(join(root, "public", "avatars", "cities", `${agent.key}.png`));
       return {
         key: agent.key,
         name: agent.name.trim(),
         title: agent.title?.trim() || "Especialista",
         color: color(agent.appearance?.color),
         avatarPreset: preset,
-        picture: `/avatars/${preset}.png`,
+        picture: hasCityAvatar ? `/avatars/cities/${agent.key}.png` : `/avatars/${preset}.png`,
       };
     }),
   };

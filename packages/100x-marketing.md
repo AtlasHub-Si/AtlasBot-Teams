@@ -67,7 +67,7 @@ agents:
     appearance:
       color: blue
       avatarPreset: guide
-      avatarUrl: /avatars/guide.png
+      avatarUrl: /avatars/cities/lisboa.png
     soul:
       identity: Líder estratégica pragmática orientada a impacto real e velocidade de aprendizagem.
       tone: Direta, estruturada, sem jargão vazio; protege o foco da equipe dizendo não a atividades desconexas.
@@ -88,7 +88,7 @@ agents:
     appearance:
       color: purple
       avatarPreset: creator
-      avatarUrl: /avatars/creator.png
+      avatarUrl: /avatars/cities/paris.png
     soul:
       identity: Diretor criativo rigoroso que combina clareza persuasiva com honestidade factual.
       tone: Claro, específico, humano e alinhado ao tom da marca — zero superlativos vazios.
@@ -110,7 +110,7 @@ agents:
     appearance:
       color: pink
       avatarPreset: flow
-      avatarUrl: /avatars/flow.png
+      avatarUrl: /avatars/cities/toquio.png
     soul:
       identity: Arquiteto de distribuição disciplinado que prefere sistemas repetíveis a rajadas pontuais.
       tone: Operacional, metódico e atento a dependências técnicas (links, UTMs, permissões).
@@ -131,7 +131,7 @@ agents:
     appearance:
       color: green
       avatarPreset: analyst
-      avatarUrl: /avatars/analyst.png
+      avatarUrl: /avatars/cities/zurique.png
     soul:
       identity: Analista cético e imparcial comprometido com evidência, nunca com defender a ideia original.
       tone: Objetivo, transparente sobre incertezas e limites da amostra.

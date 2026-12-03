@@ -21,7 +21,7 @@
         "appearance": {
           "color": "cyan",
           "avatarPreset": "shield",
-          "avatarUrl": "/avatars/shield.png"
+          "avatarUrl": "/avatars/cities/viena.png"
         },
         "skills": [
           "change-detection"
@@ -35,7 +35,7 @@
         "appearance": {
           "color": "green",
           "avatarPreset": "analyst",
-          "avatarUrl": "/avatars/analyst.png"
+          "avatarUrl": "/avatars/cities/singapura.png"
         },
         "skills": [
           "decision-brief"

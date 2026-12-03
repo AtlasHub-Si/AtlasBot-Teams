@@ -18,7 +18,7 @@ export interface DirectoryEntry {
   locale: string;
   setupMinutes: number;
   apps: Array<{ slug: string; label: string }>;
-  agents: Array<{ name: string; title: string; color: string; avatarPreset: string }>;
+  agents: Array<{ name: string; title: string; color: string; avatarPreset: string; avatarUrl?: string }>;
   skillsCount: number;
   hasReel: boolean;
   hasPdf: boolean;
@@ -110,34 +110,34 @@ export default function Directory({ entries }: { entries: DirectoryEntry[] }) {
         <div className="hero-squad" aria-hidden="true">
           <div className="squad-grid">
             <div className="squad-tile">
-              <AtlasAvatar preset="guide" name="Lisboa · Estratégia" color="blue" size={96} floating />
+              <AtlasAvatar src="/avatars/cities/lisboa.png" preset="guide" name="Lisboa · Estratégia" color="blue" size={96} floating />
               <span>Lisboa</span>
               <small>Estratégia</small>
             </div>
             <div className="squad-tile">
-              <AtlasAvatar preset="creator" name="Paris · Criativo" color="purple" size={96} floating />
+              <AtlasAvatar src="/avatars/cities/paris.png" preset="creator" name="Paris · Criativo" color="purple" size={96} floating />
               <span>Paris</span>
               <small>Criativo</small>
             </div>
             <div className="squad-tile">
-              <AtlasAvatar preset="flow" name="Tóquio · Fluxo" color="pink" size={96} floating />
+              <AtlasAvatar src="/avatars/cities/toquio.png" preset="flow" name="Tóquio · Fluxo" color="pink" size={96} floating />
               <span>Tóquio</span>
               <small>Operações</small>
             </div>
             <div className="squad-tile">
-              <AtlasAvatar preset="analyst" name="Zurique · Dados" color="green" size={96} floating />
+              <AtlasAvatar src="/avatars/cities/zurique.png" preset="analyst" name="Zurique · Dados" color="green" size={96} floating />
               <span>Zurique</span>
               <small>Analytics</small>
             </div>
             <div className="squad-tile">
-              <AtlasAvatar preset="builder" name="Berlim · Técnico" color="orange" size={96} floating />
+              <AtlasAvatar src="/avatars/cities/berlim.png" preset="builder" name="Berlim · Técnico" color="orange" size={96} floating />
               <span>Berlim</span>
               <small>Engenharia</small>
             </div>
             <div className="squad-tile">
-              <AtlasAvatar preset="shield" name="Madri · Compliance" color="cyan" size={96} floating />
-              <span>Madri</span>
-              <small>Governança</small>
+              <AtlasAvatar src="/avatars/cities/rio.png" preset="flow" name="Rio · Comunidade" color="pink" size={96} floating />
+              <span>Rio</span>
+              <small>Comunidade</small>
             </div>
           </div>
         </div>
@@ -182,6 +182,7 @@ export default function Directory({ entries }: { entries: DirectoryEntry[] }) {
 
                 <div className="card-head">
                   <AtlasAvatar
+                    src={lead?.avatarUrl}
                     preset={lead?.avatarPreset ?? "guide"}
                     name={lead?.name ?? entry.name}
                     color={lead?.color ?? "blue"}
@@ -206,7 +207,7 @@ export default function Directory({ entries }: { entries: DirectoryEntry[] }) {
                 <div className="cities-strip">
                   {entry.agents.map((ag) => (
                     <span key={ag.name} className="city-chip">
-                      <img src={`/avatars/${ag.avatarPreset}.png`} alt="" width={20} height={20} />
+                      <img src={ag.avatarUrl || `/avatars/${ag.avatarPreset}.png`} alt="" width={22} height={22} />
                       <strong>{ag.name}</strong>
                     </span>
                   ))}

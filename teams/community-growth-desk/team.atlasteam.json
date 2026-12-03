@@ -21,7 +21,7 @@
         "appearance": {
           "color": "pink",
           "avatarPreset": "flow",
-          "avatarUrl": "/avatars/flow.png"
+          "avatarUrl": "/avatars/cities/rio.png"
         },
         "skills": [
           "comment-to-crm-capture"
@@ -35,7 +35,7 @@
         "appearance": {
           "color": "cyan",
           "avatarPreset": "shield",
-          "avatarUrl": "/avatars/shield.png"
+          "avatarUrl": "/avatars/cities/dublin.png"
         },
         "skills": [
           "comment-to-crm-capture"
@@ -49,7 +49,7 @@
         "appearance": {
           "color": "blue",
           "avatarPreset": "guide",
-          "avatarUrl": "/avatars/guide.png"
+          "avatarUrl": "/avatars/cities/genebra.png"
         },
         "skills": [
           "member-onboarding-sync"
@@ -63,7 +63,7 @@
         "appearance": {
           "color": "green",
           "avatarPreset": "analyst",
-          "avatarUrl": "/avatars/analyst.png"
+          "avatarUrl": "/avatars/cities/oslo.png"
         },
         "skills": [
           "community-pulse-report"

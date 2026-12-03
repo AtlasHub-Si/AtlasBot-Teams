@@ -16,12 +16,14 @@ const HALO_MAP: Record<string, string> = {
 };
 
 export default function AtlasAvatar({
+  src,
   preset = "guide",
   name = "AtlasBot",
   color = "blue",
   size = 56,
   floating = false,
 }: {
+  src?: string;
   preset?: AvatarPreset | string;
   name?: string;
   color?: AtlasColor | string;
@@ -32,6 +34,7 @@ export default function AtlasAvatar({
     ? preset
     : "guide";
   const halo = HALO_MAP[color] ?? HALO_MAP.blue;
+  const imgSrc = src || `/avatars/${safePreset}.png`;
 
   return (
     <span
@@ -44,7 +47,7 @@ export default function AtlasAvatar({
       title={name}
     >
       <img
-        src={`/avatars/${safePreset}.png`}
+        src={imgSrc}
         alt={name}
         width={size}
         height={size}

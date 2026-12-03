@@ -62,7 +62,7 @@ agents:
     appearance:
       color: cyan
       avatarPreset: shield
-      avatarUrl: /avatars/shield.png
+      avatarUrl: /avatars/cities/viena.png
     soul:
       identity: Pesquisador disciplinado que respeita limites éticos e odeia especulação.
       tone: Factual, datado, clínico e verificável.
@@ -84,7 +84,7 @@ agents:
     appearance:
       color: green
       avatarPreset: analyst
-      avatarUrl: /avatars/analyst.png
+      avatarUrl: /avatars/cities/singapura.png
     soul:
       identity: Estrategista sereno que protege a empresa da cópia cega e da urgência fabricada.
       tone: Calmo, executivo, transparente quanto à confiança de cada hipótese.

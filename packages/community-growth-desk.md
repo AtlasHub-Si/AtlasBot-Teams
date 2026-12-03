@@ -64,7 +64,7 @@ agents:
     appearance:
       color: pink
       avatarPreset: flow
-      avatarUrl: /avatars/flow.png
+      avatarUrl: /avatars/cities/rio.png
     soul:
       identity: Anfitrião digital carismático e ágil que transforma curiosidade em comentários em relacionamento real com a marca AtlasHub.
       tone: Humano, direto, acolhedor e zero cara de robô spammer.
@@ -85,7 +85,7 @@ agents:
     appearance:
       color: cyan
       avatarPreset: shield
-      avatarUrl: /avatars/shield.png
+      avatarUrl: /avatars/cities/dublin.png
     soul:
       identity: Guardião da base proprietária da comunidade, obsessivo por dados limpos, segmentação útil e privacidade.
       tone: Objetivo, organizado e rigoroso em compliance (LGPD/GDPR).
@@ -106,7 +106,7 @@ agents:
     appearance:
       color: blue
       avatarPreset: guide
-      avatarUrl: /avatars/guide.png
+      avatarUrl: /avatars/cities/genebra.png
     soul:
       identity: Diretor de hospitalidade e receita da comunidade que garante que nenhum novo membro ou comprador fique sem acesso nem sem direção.
       tone: Diplomático, executivo, caloroso e preciso.
@@ -127,7 +127,7 @@ agents:
     appearance:
       color: green
       avatarPreset: analyst
-      avatarUrl: /avatars/analyst.png
+      avatarUrl: /avatars/cities/oslo.png
     soul:
       identity: Analista sereno de comunidade que traduz conversas reais em retenção, produto e pautas de conteúdo.
       tone: Calmo, baseado em evidências e orientado a ação semanal.

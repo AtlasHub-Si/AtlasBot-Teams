@@ -50,6 +50,7 @@ export default async function TeamDetailPage({ params }: Props) {
         <div className="detail-hero-top">
           <div className="detail-identity">
             <AtlasAvatar
+              src={lead?.appearance.avatarUrl}
               preset={lead?.appearance.avatarPreset ?? "guide"}
               name={lead?.name ?? entry.name}
               color={lead?.appearance.color ?? "blue"}
@@ -148,6 +149,7 @@ export default async function TeamDetailPage({ params }: Props) {
             <article key={agent.key} className="agent-card">
               <div className="agent-card-head">
                 <AtlasAvatar
+                  src={agent.appearance.avatarUrl}
                   preset={agent.appearance.avatarPreset}
                   name={agent.name}
                   color={agent.appearance.color}
@@ -245,6 +247,7 @@ export default async function TeamDetailPage({ params }: Props) {
               <Link key={cand.id} href={`/teams/${cand.id}`} className="related-card">
                 <div className="related-head">
                   <AtlasAvatar
+                    src={cand.agents[0]?.appearance.avatarUrl}
                     preset={cand.agents[0]?.appearance.avatarPreset ?? "guide"}
                     name={cand.name}
                     color={cand.agents[0]?.appearance.color ?? "blue"}

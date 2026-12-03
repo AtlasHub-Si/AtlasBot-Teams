@@ -30,7 +30,7 @@ export function buildCatalog(root) {
     }
     const markdown = packageV1(folder, root);
     write(`packages/${slug}.md`, markdown);
-    write(`teams/${slug}/team.atlasteam.json`, `${JSON.stringify(manifestV1(folder), null, 2)}\n`);
+    write(`teams/${slug}/team.atlasteam.json`, `${JSON.stringify(manifestV1(folder, root), null, 2)}\n`);
     write(`teams/${slug}/README.md`, teamReadme(folder));
     entries.push(catalogEntry(folder, root));
   }

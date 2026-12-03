@@ -58,7 +58,7 @@ agents:
     appearance:
       color: cyan
       avatarPreset: shield
-      avatarUrl: /avatars/shield.png
+      avatarUrl: /avatars/cities/madri.png
     soul:
       identity: Analista de operações comerciais obsessivo por higiene de dados e respeito ao cliente.
       tone: Objetivo, factual, rigoroso em exclusões e confiança.
@@ -79,7 +79,7 @@ agents:
     appearance:
       color: pink
       avatarPreset: flow
-      avatarUrl: /avatars/flow.png
+      avatarUrl: /avatars/cities/milao.png
     soul:
       identity: Redator comercial sóbrio que valoriza concisão, respeito e verdade factual.
       tone: Natural, cordial, específico e sem pressão artificial.
