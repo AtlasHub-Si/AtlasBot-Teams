@@ -123,9 +123,9 @@
         ]
       },
       "media": {
-        "infographic": null,
+        "infographic": "/media/community-growth-desk/infographic-4x5.png",
         "reel": null,
-        "blueprintPdf": null
+        "blueprintPdf": "/media/community-growth-desk/blueprint-pt-br.pdf"
       },
       "avatars": [
         {
@@ -257,9 +257,9 @@
         ]
       },
       "media": {
-        "infographic": null,
+        "infographic": "/media/engineering/infographic-4x5.png",
         "reel": null,
-        "blueprintPdf": null
+        "blueprintPdf": "/media/engineering/blueprint-pt-br.pdf"
       },
       "avatars": [
         {
@@ -387,9 +387,9 @@
         ]
       },
       "media": {
-        "infographic": null,
+        "infographic": "/media/reddit-lead-miner/infographic-4x5.png",
         "reel": null,
-        "blueprintPdf": null
+        "blueprintPdf": "/media/reddit-lead-miner/blueprint-pt-br.pdf"
       },
       "avatars": [
         {
@@ -519,9 +519,9 @@
         ]
       },
       "media": {
-        "infographic": null,
+        "infographic": "/media/video-repurposing/infographic-4x5.png",
         "reel": null,
-        "blueprintPdf": null
+        "blueprintPdf": "/media/video-repurposing/blueprint-pt-br.pdf"
       },
       "avatars": [
         {

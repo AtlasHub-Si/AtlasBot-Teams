@@ -28,6 +28,9 @@ outcomes:
   - Separar ruído e curiosos de leads reais por score explícito (ICP, dor, intenção, timing e confiança).
   - Preparar respostas úteis que agregam valor primeiro, com zero spam e 100% aprovação humana antes de postar.
 setupMinutes: 4
+media:
+  infographic: /media/reddit-lead-miner/infographic-4x5.png
+  blueprintPdf: /media/reddit-lead-miner/blueprint-pt-br.pdf
 requirements:
   apps:
     - slug: atlasdesk-suite

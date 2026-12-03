@@ -2,7 +2,7 @@
 
 > **Equipes reais de agentes de IA prontas para operar no AtlasBot, AtlasDesk-Suite e AtlasHQ — construídas e curadas pela [AtlasHub.SI](https://atlashub.si).**
 
-Cada equipe do catálogo é nomeada com **Cidades do Mundo** (Lisboa, Paris, Tóquio, Zurique, Londres, Seul, Berlim, Roma, Madri, Milão, Viena, Singapura), equipada com **avatares 3D oficiais do AtlasBot**, arquivos `SOUL.md` e `SKILL.md` auditáveis, **infográfico arquitetural 4K**, **Reel explicativo de 45s**, **Dossiê Executivo em PDF (4 páginas)** e **Prompt pronto para o Chefe de Gabinete**.
+Cada equipe do catálogo é nomeada com **Cidades do Mundo** (22 personagens oficiais em [`registry/cities.json`](./registry/cities.json)), equipada com **avatares 3D oficiais do AtlasBot**, arquivos `SOUL.md` e `SKILL.md` auditáveis, **infográfico arquitetural 4K**, **Reel explicativo de 45s**, **Dossiê Executivo em PDF (4 páginas)** e **Prompt pronto para o Chefe de Gabinete**.
 
 ---
 
@@ -14,10 +14,10 @@ Cada equipe do catálogo é nomeada com **Cidades do Mundo** (Lisboa, Paris, Tó
 | **[SEO Growth Team](./teams/seo-growth)** | **Londres** · **Seul** · **Berlim** · **Roma** | `AtlasDesk-Suite` · `AtlasBot` | `SEOGROWTH` | [PDF](./public/media/seo-growth/blueprint-pt-br.pdf) |
 | **[Inbox & CRM Follow-up](./teams/inbox-follow-up)** | **Madri** · **Milão** | `AtlasDesk-Suite CRM` · `AtlasBot` | `FOLLOWUPCRM` | [PDF](./public/media/inbox-follow-up/blueprint-pt-br.pdf) |
 | **[Competitor Watch](./teams/competitor-watch)** | **Viena** · **Singapura** | `AtlasHQ` · `AtlasDesk-Suite` · `AtlasBot` | `COMPWATCH` | [PDF](./public/media/competitor-watch/blueprint-pt-br.pdf) |
-| **[Community Growth & Lead Desk](./teams/community-growth-desk)** | **Rio** · **Dublin** · **Genebra** · **Oslo** | `AtlasDesk-Suite CRM` · `AtlasBot` · `AtlasHQ` | `COMUNIDADE` | [Playbook](./packages/community-growth-desk.md) |
-| **[Video Repurposing Studio](./teams/video-repurposing)** | **Los Angeles** · **Sydney** · **Toronto** | `AtlasDesk-Suite` · `AtlasBot` | `VIDEOCORTES` | [Playbook](./packages/video-repurposing.md) |
-| **[Community & Reddit Lead Miner](./teams/reddit-lead-miner)** | **Amsterdã** · **Austin** | `AtlasDesk-Suite CRM` · `AtlasBot` | `LEADRADAR` | [Playbook](./packages/reddit-lead-miner.md) |
-| **[Full-Stack Engineering Squad](./teams/engineering)** | **São Francisco** · **Berlim** · **Zurique** · **Madri** | `AtlasBot` · `AtlasHQ` · `AtlasDesk-Suite` | `ENGENHARIA` | [Playbook](./packages/engineering.md) |
+| **[Community Growth & Lead Desk](./teams/community-growth-desk)** | **Rio** · **Dublin** · **Genebra** · **Oslo** | `AtlasDesk-Suite CRM` · `AtlasBot` · `AtlasHQ` | `COMUNIDADE` | [PDF](./public/media/community-growth-desk/blueprint-pt-br.pdf) |
+| **[Video Repurposing Studio](./teams/video-repurposing)** | **Los Angeles** · **Sydney** · **Toronto** | `AtlasDesk-Suite` · `AtlasBot` | `VIDEOCORTES` | [PDF](./public/media/video-repurposing/blueprint-pt-br.pdf) |
+| **[Community & Reddit Lead Miner](./teams/reddit-lead-miner)** | **Amsterdã** · **Austin** | `AtlasDesk-Suite CRM` · `AtlasBot` | `LEADRADAR` | [PDF](./public/media/reddit-lead-miner/blueprint-pt-br.pdf) |
+| **[Full-Stack Engineering Squad](./teams/engineering)** | **São Francisco** · **Berlim** · **Zurique** · **Madri** | `AtlasBot` · `AtlasHQ` · `AtlasDesk-Suite` | `ENGENHARIA` | [PDF](./public/media/engineering/blueprint-pt-br.pdf) |
 
 ---
 

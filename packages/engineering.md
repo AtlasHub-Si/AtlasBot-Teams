@@ -30,6 +30,9 @@ outcomes:
   - Entregar código limpo, testado e revisado quanto a regressões, performance e vulnerabilidades.
   - Validar cada release com checklist objetivo de build, testes, rollback e aprovação humana de deploy.
 setupMinutes: 6
+media:
+  infographic: /media/engineering/infographic-4x5.png
+  blueprintPdf: /media/engineering/blueprint-pt-br.pdf
 requirements:
   apps:
     - slug: github

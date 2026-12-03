@@ -29,6 +29,9 @@ outcomes:
   - Remover silêncios, centralizar o falante, aplicar identidade visual e legendas de alta legibilidade mobile.
   - Apresentar plano de cortes com timestamps exatos e aguardar aprovação humana antes de renderizar ou publicar.
 setupMinutes: 5
+media:
+  infographic: /media/video-repurposing/infographic-4x5.png
+  blueprintPdf: /media/video-repurposing/blueprint-pt-br.pdf
 requirements:
   apps:
     - slug: atlasdesk-suite

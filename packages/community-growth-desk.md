@@ -32,6 +32,9 @@ outcomes:
   - Onboarding imediato de vendas e entradas Whop/Hotmart/Stripe no Discord, Whop e AtlasClub com alerta de receita em tempo real.
   - Relatório semanal de retenção e dúvidas frequentes transformando perguntas reais da comunidade em novos vídeos e equipes.
 setupMinutes: 6
+media:
+  infographic: /media/community-growth-desk/infographic-4x5.png
+  blueprintPdf: /media/community-growth-desk/blueprint-pt-br.pdf
 requirements:
   apps:
     - slug: atlasdesk-suite
